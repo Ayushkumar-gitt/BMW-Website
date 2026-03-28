@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bmw-blue: #1C69D4;
+  --color-bmw-dark: #1a1a1a;
+  --color-bmw-black: #0a0a0a;
+}
+
+body {
+  background-color: var(--color-bmw-black);
+  color: white;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.text-gradient {
+  background: linear-gradient(to right, var(--color-bmw-blue), #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-bmw-blue {
+  background-color: var(--color-bmw-blue);
+}
+
+.bg-bmw-dark {
+  background-color: var(--color-bmw-dark);
+}
+
+.bg-bmw-black {
+  background-color: var(--color-bmw-black);
+}
+
+.text-bmw-blue {
+  color: var(--color-bmw-blue);
+}
+
+.border-bmw-blue {
+  border-color: var(--color-bmw-blue);
+}
+
+.from-bmw-blue {
+  --tw-gradient-from: var(--color-bmw-blue);
+}
+
+.to-bmw-blue {
+  --tw-gradient-to: var(--color-bmw-blue);
+}
+
+.hover\:bg-bmw-blue:hover {
+  background-color: var(--color-bmw-blue);
+}
+
+.hover\:text-bmw-blue:hover {
+  color: var(--color-bmw-blue);
+}
+
+.hover\:border-bmw-blue:hover {
+  border-color: var(--color-bmw-blue);
+}
